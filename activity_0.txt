@@ -215,3 +215,4 @@ docs: update notes - Sat Nov 28 10:33:50 UTC 2026
 docs: update notes - Mon Nov 30 12:29:41 UTC 2026
 docs: update notes - Mon Nov 30 12:43:13 UTC 2026
 docs: update notes - Mon Nov 30 15:21:38 UTC 2026
+perf: small optimization - Tue Dec  1 21:33:48 UTC 2026
